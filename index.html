@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#310812">
+
+  <title>Akshay & Sandra | Wedding Invitation</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Italianno&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="loader" id="loader">
+    <div>A <span>&</span> S</div>
+    <p>AN INVITATION TO FOREVER</p>
+  </div>
+
+  <canvas id="particles"></canvas>
+
+  <!-- ENVELOPE INTRO -->
+  <section class="intro" id="intro">
+
+    <div class="intro-content">
+
+      <p class="intro-small">A SPECIAL INVITATION</p>
+
+      <div class="envelope" id="envelope">
+
+        <div class="envelope-back"></div>
+
+        <div class="letter">
+          <span class="letter-monogram">A <i>&</i> S</span>
+          <p>YOU'RE INVITED</p>
+        </div>
+
+        <div class="envelope-flap"></div>
+        <div class="envelope-front"></div>
+
+        <button class="seal" id="openBtn" aria-label="Open invitation">
+          A <span>&</span> S
+        </button>
+
+      </div>
+
+      <p class="tap-text">✦ TOUCH THE GOLDEN SEAL ✦</p>
+
+    </div>
+  </section>
+
+
+  <!-- MAIN WEBSITE -->
+  <main id="mainContent">
+
+    <!-- HERO -->
+    <section class="hero">
+
+      <div class="ornament">✧ ♡ ✧</div>
+
+      <p class="eyebrow">TOGETHER WITH THEIR FAMILIES</p>
+
+      <h1>We're Getting Married</h1>
+
+      <p class="hero-sub">
+        And we would love you to be a part of our special day.
+      </p>
+
+      <div class="hero-names">
+        <span>Akshay</span>
+        <i>&</i>
+        <span>Sandra</span>
+      </div>
+
+      <div class="date-line">25 · 04 · 2027</div>
+
+      <!-- COUNTDOWN -->
+      <div class="countdown-section">
+
+        <p class="countdown-heading">
+          COUNTING DOWN TO FOREVER
+        </p>
+
+        <div class="countdown" id="countdown">
+
+          <div class="count-box">
+            <span id="days">000</span>
+            <small>DAYS</small>
+          </div>
+
+          <div class="count-box">
+            <span id="hours">00</span>
+            <small>HOURS</small>
+          </div>
+
+          <div class="count-box">
+            <span id="minutes">00</span>
+            <small>MINUTES</small>
+          </div>
+
+          <div class="count-box">
+            <span id="seconds">00</span>
+            <small>SECONDS</small>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="ornament">♡</div>
+
+      <a href="#couple" class="scroll-link">
+        DISCOVER OUR INVITATION ↓
+      </a>
+
+    </section>
+
+
+    <!-- COUPLE PHOTO -->
+    <section class="couple section" id="couple">
+
+      <p class="eyebrow">TWO HEARTS, ONE JOURNEY</p>
+
+      <h2>Our Beautiful Beginning</h2>
+
+      <div class="photo-frame">
+
+        <div class="photo-inner">
+          <img src="assets/couple.jpg"
+               alt="Akshay and Sandra together">
+        </div>
+
+        <span class="photo-decoration top-left">♡</span>
+        <span class="photo-decoration bottom-right">♡</span>
+
+      </div>
+
+      <h3 class="couple-names">
+        Akshay <i>&</i> Sandra
+      </h3>
+
+      <p class="couple-quote">
+        "With the blessings of our families,<br>
+        we begin our forever."
+      </p>
+
+    </section>
+
+
+    <!-- INVITATION MESSAGE -->
+    <section class="message section">
+
+      <div class="divider">✧ ━━━━━ ♡ ━━━━━ ✧</div>
+
+      <p class="eyebrow">A DAY TO REMEMBER</p>
+
+      <h2>With Joy in Our Hearts</h2>
+
+      <p class="message-text">
+        With the love and blessings of our families,
+        we are delighted to invite you to celebrate
+        the beginning of our new journey together.
+        Your presence will make our day even more special.
+      </p>
+
+      <div class="divider">✧ ━━━━━ ♡ ━━━━━ ✧</div>
+
+    </section>
+
+
+    <!-- WEDDING DETAILS -->
+    <section class="details section" id="details">
+
+      <p class="eyebrow">SAVE THE DATE</p>
+
+      <h2>The Wedding Day</h2>
+
+      <!-- ANIMATED BUTTERFLY -->
+      <div class="butterfly" id="butterfly" aria-hidden="true">
+        <span class="butterfly-wing wing-left"></span>
+        <span class="butterfly-wing wing-right"></span>
+        <span class="butterfly-body"></span>
+        <span class="butterfly-antenna antenna-left"></span>
+        <span class="butterfly-antenna antenna-right"></span>
+      </div>
+
+      <div class="details-card">
+
+        <div class="detail-item">
+          <span class="detail-icon">♡</span>
+          <p class="detail-label">DATE</p>
+          <h3>25 April 2027</h3>
+          <p>Sunday</p>
+        </div>
+
+        <div class="detail-divider"></div>
+
+        <div class="detail-item">
+          <span class="detail-icon">◷</span>
+          <p class="detail-label">TIME</p>
+          <h3>11:10 AM – 11:30 AM</h3>
+          <p>Wedding Ceremony</p>
+        </div>
+
+        <div class="detail-divider"></div>
+
+        <div class="detail-item">
+          <span class="detail-icon">♡</span>
+          <p class="detail-label">VENUE</p>
+          <h3>Ettumanoor Mahadeva Temple</h3>
+          <p>Ettumanoor, Kerala</p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- FINAL SECTION -->
+    <section class="final-section section">
+
+      <div class="final-ornament">♡</div>
+
+      <p class="eyebrow">A NEW CHAPTER BEGINS</p>
+
+      <h2>Forever Starts Here</h2>
+
+      <div class="final-photo">
+        <img src="assets/couple.jpg2.jpeg"
+             alt="Akshay and Sandra">
+      </div>
+
+      <p class="final-names">
+        Akshay <i>&</i> Sandra
+      </p>
+
+      <p class="thank-you">
+        We look forward to celebrating this beautiful day with you.
+      </p>
+
+      <div class="final-ornament">✧ ♡ ✧</div>
+
+    </section>
+
+
+    <footer>
+      <p>MADE WITH LOVE</p>
+      <span>AKSHAY & SANDRA · 2027</span>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
